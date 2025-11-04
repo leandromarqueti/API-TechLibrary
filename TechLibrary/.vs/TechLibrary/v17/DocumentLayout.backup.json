@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\NLW Connect C#\\TechLibrary\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23AB6D5C-5447-4679-88F0-76FCB1279A07}|TechLibrary.Api\\TechLibrary.Api.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\nlw connect c#\\techlibrary\\techlibrary.api\\usercases\\checkouts\\registerbookcheckoutusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23AB6D5C-5447-4679-88F0-76FCB1279A07}|TechLibrary.Api\\TechLibrary.Api.csproj|solutionrelative:techlibrary.api\\usercases\\checkouts\\registerbookcheckoutusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23AB6D5C-5447-4679-88F0-76FCB1279A07}|TechLibrary.Api\\TechLibrary.Api.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\nlw connect c#\\techlibrary\\techlibrary.api\\services\\loggeduser\\loggeduserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23AB6D5C-5447-4679-88F0-76FCB1279A07}|TechLibrary.Api\\TechLibrary.Api.csproj|solutionrelative:techlibrary.api\\services\\loggeduser\\loggeduserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23AB6D5C-5447-4679-88F0-76FCB1279A07}|TechLibrary.Api\\TechLibrary.Api.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\nlw connect c#\\techlibrary\\techlibrary.api\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23AB6D5C-5447-4679-88F0-76FCB1279A07}|TechLibrary.Api\\TechLibrary.Api.csproj|solutionrelative:techlibrary.api\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23AB6D5C-5447-4679-88F0-76FCB1279A07}|TechLibrary.Api\\TechLibrary.Api.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\nlw connect c#\\techlibrary\\techlibrary.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23AB6D5C-5447-4679-88F0-76FCB1279A07}|TechLibrary.Api\\TechLibrary.Api.csproj|solutionrelative:techlibrary.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23AB6D5C-5447-4679-88F0-76FCB1279A07}|TechLibrary.Api\\TechLibrary.Api.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\nlw connect c#\\techlibrary\\techlibrary.api\\infraestruture\\security\\tokens\\access\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23AB6D5C-5447-4679-88F0-76FCB1279A07}|TechLibrary.Api\\TechLibrary.Api.csproj|solutionrelative:techlibrary.api\\infraestruture\\security\\tokens\\access\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23AB6D5C-5447-4679-88F0-76FCB1279A07}|TechLibrary.Api\\TechLibrary.Api.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\nlw connect c#\\techlibrary\\techlibrary.api\\domain\\entities\\checkout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23AB6D5C-5447-4679-88F0-76FCB1279A07}|TechLibrary.Api\\TechLibrary.Api.csproj|solutionrelative:techlibrary.api\\domain\\entities\\checkout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoggedUserService.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\NLW Connect C#\\TechLibrary\\TechLibrary.Api\\Services\\LoggedUser\\LoggedUserService.cs",
+              "RelativeDocumentMoniker": "TechLibrary.Api\\Services\\LoggedUser\\LoggedUserService.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\NLW Connect C#\\TechLibrary\\TechLibrary.Api\\Services\\LoggedUser\\LoggedUserService.cs",
+              "RelativeToolTip": "TechLibrary.Api\\Services\\LoggedUser\\LoggedUserService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T00:20:49.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JwtTokenGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\NLW Connect C#\\TechLibrary\\TechLibrary.Api\\Infraestruture\\Security\\Tokens\\Access\\JwtTokenGenerator.cs",
+              "RelativeDocumentMoniker": "TechLibrary.Api\\Infraestruture\\Security\\Tokens\\Access\\JwtTokenGenerator.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\NLW Connect C#\\TechLibrary\\TechLibrary.Api\\Infraestruture\\Security\\Tokens\\Access\\JwtTokenGenerator.cs",
+              "RelativeToolTip": "TechLibrary.Api\\Infraestruture\\Security\\Tokens\\Access\\JwtTokenGenerator.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T23:58:31.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\NLW Connect C#\\TechLibrary\\TechLibrary.Api\\Program.cs",
+              "RelativeDocumentMoniker": "TechLibrary.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\NLW Connect C#\\TechLibrary\\TechLibrary.Api\\Program.cs",
+              "RelativeToolTip": "TechLibrary.Api\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAcwCsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T23:46:44.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegisterBookCheckoutUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\NLW Connect C#\\TechLibrary\\TechLibrary.Api\\UserCases\\Checkouts\\RegisterBookCheckoutUseCase.cs",
+              "RelativeDocumentMoniker": "TechLibrary.Api\\UserCases\\Checkouts\\RegisterBookCheckoutUseCase.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\NLW Connect C#\\TechLibrary\\TechLibrary.Api\\UserCases\\Checkouts\\RegisterBookCheckoutUseCase.cs",
+              "RelativeToolTip": "TechLibrary.Api\\UserCases\\Checkouts\\RegisterBookCheckoutUseCase.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T22:55:08.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Checkout.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\NLW Connect C#\\TechLibrary\\TechLibrary.Api\\Domain\\Entities\\Checkout.cs",
+              "RelativeDocumentMoniker": "TechLibrary.Api\\Domain\\Entities\\Checkout.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\NLW Connect C#\\TechLibrary\\TechLibrary.Api\\Domain\\Entities\\Checkout.cs",
+              "RelativeToolTip": "TechLibrary.Api\\Domain\\Entities\\Checkout.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T22:42:28.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CheckoutController.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\NLW Connect C#\\TechLibrary\\TechLibrary.Api\\Controllers\\CheckoutController.cs",
+              "RelativeDocumentMoniker": "TechLibrary.Api\\Controllers\\CheckoutController.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\NLW Connect C#\\TechLibrary\\TechLibrary.Api\\Controllers\\CheckoutController.cs",
+              "RelativeToolTip": "TechLibrary.Api\\Controllers\\CheckoutController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T22:38:55.429Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

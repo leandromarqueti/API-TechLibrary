@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "UiixYEt4xLk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\NLW Connect C#\\TechLibrary\\TechLibrary.Communication\\TechLibrary.Communication.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\leand\\.nuget\\packages\\system.numerics.vectors\\4.5.0\\system.numerics.vectors.4.5.0.nupkg.sha512",
+    "C:\\Users\\leand\\.nuget\\packages\\xamarin.essentials\\1.8.1\\xamarin.essentials.1.8.1.nupkg.sha512"
+  ],
+  "logs": []
+}
